@@ -2,5 +2,7 @@ The priority:
 1. Git and github
 2. REST-FULL API
 3. PYTHON
+
    ^BASIC
+   ^OPENCV
 4. Laravel
