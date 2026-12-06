@@ -5,3 +5,4 @@ The priority:
    ^BASIC
    ^OPENCV
 4. Laravel
+5. Ajax
